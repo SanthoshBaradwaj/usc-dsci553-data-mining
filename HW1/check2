@@ -1,0 +1,1 @@
+{"m1": 14.299752473831177, "m2": 38.73372793197632, "reason": "Spark sorting is slower than python sorting as spark does sorting using map and reduce functions which involves a lot of shuffle calls across various nodes that the data is held in which is very time expensive thereby leading to slower sorting in spark than python."}
